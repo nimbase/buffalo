@@ -1,0 +1,5 @@
+nimTitle	dsl	buffalo/dsl.html	module buffalo/dsl		0
+nim	withBorrow	buffalo/dsl.html#withBorrow.m,auto,untyped,untyped	macro withBorrow(pool: var auto; bufName: untyped; body: untyped): untyped		361
+nim	withBorrows	buffalo/dsl.html#withBorrows.m,varargs[untyped]	macro withBorrows(args: varargs[untyped]): untyped		409
+nim	buffaloScope	buffalo/dsl.html#buffaloScope.m,untyped	macro buffaloScope(body: untyped): untyped		479
+nim	reuse	buffalo/dsl.html#reuse.t,auto,untyped	template reuse(b: var auto; body: untyped): untyped		641

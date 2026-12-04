@@ -1,0 +1,8 @@
+nimTitle	policy	buffalo/policy.html	module buffalo/policy		0
+nim	Retain	buffalo/policy.html#Retain	object Retain		10
+nim	Zero	buffalo/policy.html#Zero	object Zero		13
+nim	clear	buffalo/policy.html#clear,StaticBuffer[T,Cap],typedesc[Retain]	proc clear[T; Cap: static int](b: var StaticBuffer[T, Cap]; _: typedesc[Retain])		17
+nim	clear	buffalo/policy.html#clear,StaticBuffer[T,Cap],typedesc[Zero]	proc clear[T; Cap: static int](b: var StaticBuffer[T, Cap]; _: typedesc[Zero])		22
+nim	clear	buffalo/policy.html#clear,PooledBuffer[T],typedesc[Retain]	proc clear[T](b: var PooledBuffer[T]; _: typedesc[Retain])		27
+nim	clear	buffalo/policy.html#clear,PooledBuffer[T],typedesc[Zero]	proc clear[T](b: var PooledBuffer[T]; _: typedesc[Zero])		30
+nimgrp	clear	buffalo/policy.html#clear-procs-all	proc		17

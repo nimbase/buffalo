@@ -1,0 +1,45 @@
+nimTitle	adapters	buffalo/adapters.html	module buffalo/adapters		0
+nim	toOpenArray	buffalo/adapters.html#toOpenArray.t,StaticBuffer[T,Cap]	template toOpenArray[T; Cap: static int](b: StaticBuffer[T, Cap]): untyped		24
+nim	toOpenArray	buffalo/adapters.html#toOpenArray.t,PooledBuffer[T]	template toOpenArray[T](b: PooledBuffer[T]): untyped		31
+nim	memView	buffalo/adapters.html#memView.t,MemFile	template memView(mf: MemFile): untyped		34
+nim	sliceView	buffalo/adapters.html#sliceView.t,MemSlice	template sliceView(ms: MemSlice): untyped		38
+nim	ptrView	buffalo/adapters.html#ptrView.t,ptr.UncheckedArray[T],int	template ptrView[T](p: ptr UncheckedArray[T]; n: int): untyped		42
+nim	memChunks	buffalo/adapters.html#memChunks.i,MemFile,int	iterator memChunks(mf: MemFile; chunkSize: int): MemSlice		46
+nim	toSeq	buffalo/adapters.html#toSeq,StaticBuffer[T,Cap]	proc toSeq[T; Cap: static int](b: StaticBuffer[T, Cap]): seq[T]		62
+nim	toSeq	buffalo/adapters.html#toSeq,PooledBuffer[T]	proc toSeq[T](b: PooledBuffer[T]): seq[T]		72
+nim	toString	buffalo/adapters.html#toString,StaticBuffer[byte,Cap]	proc toString[Cap: static int](b: StaticBuffer[byte, Cap]): string		82
+nim	toString	buffalo/adapters.html#toString,StaticBuffer[char,Cap]	proc toString[Cap: static int](b: StaticBuffer[char, Cap]): string		87
+nim	toString	buffalo/adapters.html#toString,PooledBuffer[byte]	proc toString(b: PooledBuffer[byte]): string		92
+nim	toString	buffalo/adapters.html#toString,PooledBuffer[char]	proc toString(b: PooledBuffer[char]): string		97
+nim	copyFrom	buffalo/adapters.html#copyFrom,StaticBuffer[T,Cap],openArray[T]	proc copyFrom[T; Cap: static int](b: var StaticBuffer[T, Cap]; src: openArray[T])		106
+nim	copyFrom	buffalo/adapters.html#copyFrom,PooledBuffer[T],openArray[T]	proc copyFrom[T](b: var PooledBuffer[T]; src: openArray[T])		120
+nim	appendMany	buffalo/adapters.html#appendMany,StaticBuffer[T,Cap],openArray[T]	proc appendMany[T; Cap: static int](b: var StaticBuffer[T, Cap]; src: openArray[T])		131
+nim	appendMany	buffalo/adapters.html#appendMany,PooledBuffer[T],openArray[T]	proc appendMany[T](b: var PooledBuffer[T]; src: openArray[T])		144
+nim	copyFrom	buffalo/adapters.html#copyFrom,StaticBuffer[byte,Cap],string	proc copyFrom[Cap: static int](b: var StaticBuffer[byte, Cap]; src: string)		159
+nim	copyFrom	buffalo/adapters.html#copyFrom,StaticBuffer[char,Cap],string	proc copyFrom[Cap: static int](b: var StaticBuffer[char, Cap]; src: string)		168
+nim	appendMany	buffalo/adapters.html#appendMany,StaticBuffer[char,Cap],string	proc appendMany[Cap: static int](b: var StaticBuffer[char, Cap]; src: string)		177
+nim	copyFrom	buffalo/adapters.html#copyFrom,PooledBuffer[byte],string	proc copyFrom(b: var PooledBuffer[byte]; src: string)		186
+nim	appendMany	buffalo/adapters.html#appendMany,StaticBuffer[byte,Cap],string	proc appendMany[Cap: static int](b: var StaticBuffer[byte, Cap]; src: string)		192
+nim	appendMany	buffalo/adapters.html#appendMany,PooledBuffer[byte],string	proc appendMany(b: var PooledBuffer[byte]; src: string)		201
+nim	blit	buffalo/adapters.html#blit,openArray[T],openArray[T]	proc blit[T](dst: var openArray[T]; src: openArray[T])		211
+nim	copyFromMemFile	buffalo/adapters.html#copyFromMemFile,StaticBuffer[T,Cap],MemFile	proc copyFromMemFile[T; Cap: static int](b: var StaticBuffer[T, Cap]; mf: MemFile)		229
+nim	copyFromMemFile	buffalo/adapters.html#copyFromMemFile,PooledBuffer[T],MemFile	proc copyFromMemFile[T](b: var PooledBuffer[T]; mf: MemFile)		242
+nim	copyFromMemFile	buffalo/adapters.html#copyFromMemFile,StaticBuffer[T,Cap],MemFile,int,int	proc copyFromMemFile[T; Cap: static int](b: var StaticBuffer[T, Cap]; mf: MemFile;\n                                    offset, len: int)		250
+nim	copyFromMemFile	buffalo/adapters.html#copyFromMemFile,PooledBuffer[T],MemFile,int,int	proc copyFromMemFile[T](b: var PooledBuffer[T]; mf: MemFile; offset, len: int)		266
+nim	copyFromSlice	buffalo/adapters.html#copyFromSlice,StaticBuffer[T,Cap],MemSlice	proc copyFromSlice[T; Cap: static int](b: var StaticBuffer[T, Cap]; ms: MemSlice)		278
+nim	copyFromSlice	buffalo/adapters.html#copyFromSlice,PooledBuffer[T],MemSlice	proc copyFromSlice[T](b: var PooledBuffer[T]; ms: MemSlice)		289
+nim	copyToSlice	buffalo/adapters.html#copyToSlice,StaticBuffer[T,Cap],MemSlice	proc copyToSlice[T; Cap: static int](b: StaticBuffer[T, Cap]; ms: MemSlice)		308
+nim	copyToSlice	buffalo/adapters.html#copyToSlice,PooledBuffer[T],MemSlice	proc copyToSlice[T](b: PooledBuffer[T]; ms: MemSlice)		320
+nim	copyToMemFile	buffalo/adapters.html#copyToMemFile,StaticBuffer[T,Cap],MemFile	proc copyToMemFile[T; Cap: static int](b: StaticBuffer[T, Cap]; mf: MemFile)		328
+nim	copyToMemFile	buffalo/adapters.html#copyToMemFile,PooledBuffer[T],MemFile	proc copyToMemFile[T](b: PooledBuffer[T]; mf: MemFile)		340
+nim	copyToMemFile	buffalo/adapters.html#copyToMemFile,StaticBuffer[T,Cap],MemFile,int,int	proc copyToMemFile[T; Cap: static int](b: StaticBuffer[T, Cap]; mf: MemFile;\n                                  offset, len: int)		348
+nim	copyToMemFile	buffalo/adapters.html#copyToMemFile,PooledBuffer[T],MemFile,int,int	proc copyToMemFile[T](b: PooledBuffer[T]; mf: MemFile; offset, len: int)		363
+nimgrp	copyfrom	buffalo/adapters.html#copyFrom-procs-all	proc		106
+nimgrp	copyfrommemfile	buffalo/adapters.html#copyFromMemFile-procs-all	proc		229
+nimgrp	copytoslice	buffalo/adapters.html#copyToSlice-procs-all	proc		308
+nimgrp	tostring	buffalo/adapters.html#toString-procs-all	proc		82
+nimgrp	copyfromslice	buffalo/adapters.html#copyFromSlice-procs-all	proc		278
+nimgrp	toseq	buffalo/adapters.html#toSeq-procs-all	proc		62
+nimgrp	copytomemfile	buffalo/adapters.html#copyToMemFile-procs-all	proc		328
+nimgrp	appendmany	buffalo/adapters.html#appendMany-procs-all	proc		131
+nimgrp	toopenarray	buffalo/adapters.html#toOpenArray-templates-all	template		24

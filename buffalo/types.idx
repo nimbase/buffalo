@@ -1,0 +1,45 @@
+nimTitle	types	buffalo/types.html	module buffalo/types		0
+nim	buffalo	buffalo/types.html#buffalo.t	template buffalo()		23
+nim	StaticBuffer	buffalo/types.html#StaticBuffer	object StaticBuffer		32
+nim	PooledBuffer	buffalo/types.html#PooledBuffer	object PooledBuffer		38
+nim	BuffaloBacking	buffalo/types.html#BuffaloBacking	type BuffaloBacking		45
+nim	cap	buffalo/types.html#cap,StaticBuffer[T,Cap]	proc cap[T; Cap: static int](b: StaticBuffer[T, Cap]): int		56
+nim	cap	buffalo/types.html#cap,PooledBuffer[T]	proc cap[T](b: PooledBuffer[T]): int		60
+nim	initPool	buffalo/types.html#initPool,typedesc[T],int,int	proc initPool[T](t: typedesc[T]; cap: int; maxCap: int = 0): PooledBuffer[T]		67
+nim	clear	buffalo/types.html#clear,StaticBuffer[T,Cap],staticbool	proc clear[T; Cap: static int](b: var StaticBuffer[T, Cap]; zero: static bool = false)		80
+nim	clear	buffalo/types.html#clear,PooledBuffer[T],staticbool	proc clear[T](b: var PooledBuffer[T]; zero: static bool = false)		92
+nim	ensureCap	buffalo/types.html#ensureCap,PooledBuffer[T],int	proc ensureCap[T](b: var PooledBuffer[T]; need: int)		106
+nim	setLen	buffalo/types.html#setLen,StaticBuffer[T,Cap],int	proc setLen[T; Cap: static int](b: var StaticBuffer[T, Cap]; n: int)		124
+nim	setLen	buffalo/types.html#setLen,PooledBuffer[T],int	proc setLen[T](b: var PooledBuffer[T]; n: int)		135
+nim	pop	buffalo/types.html#pop,StaticBuffer[T,Cap]	proc pop[T; Cap: static int](b: var StaticBuffer[T, Cap]): T		147
+nim	pop	buffalo/types.html#pop,PooledBuffer[T]	proc pop[T](b: var PooledBuffer[T]): T		153
+nim	ensureLen	buffalo/types.html#ensureLen,StaticBuffer[T,Cap],int	proc ensureLen[T; Cap: static int](b: var StaticBuffer[T, Cap]; n: int)		163
+nim	ensureLen	buffalo/types.html#ensureLen,PooledBuffer[T],int	proc ensureLen[T](b: var PooledBuffer[T]; n: int)		175
+nim	reserve	buffalo/types.html#reserve,StaticBuffer[T,Cap],int	proc reserve[T; Cap: static int](b: var StaticBuffer[T, Cap]; n: int)		189
+nim	reserve	buffalo/types.html#reserve,PooledBuffer[T],int	proc reserve[T](b: var PooledBuffer[T]; n: int)		195
+nim	ensureUnused	buffalo/types.html#ensureUnused,StaticBuffer[T,Cap],int	proc ensureUnused[T; Cap: static int](b: var StaticBuffer[T, Cap]; n: int)		201
+nim	ensureUnused	buffalo/types.html#ensureUnused,PooledBuffer[T],int	proc ensureUnused[T](b: var PooledBuffer[T]; n: int)		208
+nim	shrinkToFit	buffalo/types.html#shrinkToFit,StaticBuffer[T,Cap]	proc shrinkToFit[T; Cap: static int](b: var StaticBuffer[T, Cap])		214
+nim	shrinkToFit	buffalo/types.html#shrinkToFit,PooledBuffer[T]	proc shrinkToFit[T](b: var PooledBuffer[T])		219
+nim	setMaxCap	buffalo/types.html#setMaxCap,PooledBuffer[T],int	proc setMaxCap[T](b: var PooledBuffer[T]; m: int)		224
+nim	shrinkAfterSpike	buffalo/types.html#shrinkAfterSpike,PooledBuffer[T],int	proc shrinkAfterSpike[T](b: var PooledBuffer[T]; steady: int)		236
+nim	add	buffalo/types.html#add,StaticBuffer[T,Cap],T	proc add[T; Cap: static int](b: var StaticBuffer[T, Cap]; v: T)		247
+nim	addUnchecked	buffalo/types.html#addUnchecked,StaticBuffer[T,Cap],T	proc addUnchecked[T; Cap: static int](b: var StaticBuffer[T, Cap]; v: T)		253
+nim	add	buffalo/types.html#add,PooledBuffer[T],T	proc add[T](b: var PooledBuffer[T]; v: T)		261
+nim	`[]`	buffalo/types.html#[],StaticBuffer[T,Cap],int	proc `[]`[T; Cap: static int](b: var StaticBuffer[T, Cap]; i: int): var T		267
+nim	`[]`	buffalo/types.html#[],StaticBuffer[T,Cap],int_2	proc `[]`[T; Cap: static int](b: StaticBuffer[T, Cap]; i: int): lent T		272
+nim	`[]`	buffalo/types.html#[],PooledBuffer[T],int	proc `[]`[T](b: var PooledBuffer[T]; i: int): var T		277
+nim	`[]`	buffalo/types.html#[],PooledBuffer[T],int_2	proc `[]`[T](b: PooledBuffer[T]; i: int): lent T		280
+nim	`[]=`	buffalo/types.html#[]=,StaticBuffer[T,Cap],int,T	proc `[]=`[T; Cap: static int](b: var StaticBuffer[T, Cap]; i: int; v: T)		283
+nim	`[]=`	buffalo/types.html#[]=,PooledBuffer[T],int,T	proc `[]=`[T](b: var PooledBuffer[T]; i: int; v: T)		288
+nimgrp	reserve	buffalo/types.html#reserve-procs-all	proc		189
+nimgrp	[]=	buffalo/types.html#[]=-procs-all	proc		283
+nimgrp	ensurelen	buffalo/types.html#ensureLen-procs-all	proc		163
+nimgrp	cap	buffalo/types.html#cap-procs-all	proc		56
+nimgrp	[]	buffalo/types.html#[]-procs-all	proc		267
+nimgrp	clear	buffalo/types.html#clear-procs-all	proc		80
+nimgrp	ensureunused	buffalo/types.html#ensureUnused-procs-all	proc		201
+nimgrp	setlen	buffalo/types.html#setLen-procs-all	proc		124
+nimgrp	shrinktofit	buffalo/types.html#shrinkToFit-procs-all	proc		214
+nimgrp	add	buffalo/types.html#add-procs-all	proc		247
+nimgrp	pop	buffalo/types.html#pop-procs-all	proc		147
